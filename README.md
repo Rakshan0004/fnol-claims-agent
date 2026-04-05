@@ -4,7 +4,7 @@ An intelligent automation agent designed to ingest First Notice of Loss (FNOL) d
 
 ---
 
-## 🚀 Quick Start for Navsheen (Local Run)
+## 🚀 Quick Start (Local Run)
 
 ### 1. Prerequisites
 - Python 3.10 or higher installed.
